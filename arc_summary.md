@@ -2,7 +2,7 @@
 ## Full-Arc Summary for Reader Panel
 
 This document contains chapter summaries, opening/closing passages,
-and key dialogue for all 23 chapters. Total novel: 79,799 words.
+and key dialogue for all 19 chapters. Total novel: 79,456 words.
 
 PREMISE: In Cantamura, a city where law is sung into binding through
 specific musical intervals, 14-year-old Cass Bellwright can hear when

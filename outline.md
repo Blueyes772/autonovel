@@ -1,7 +1,7 @@
 # THE SECOND SON OF THE HOUSE OF BELLS
 ## Chapter Outline (reflects actual novel as-written)
 
-**23 chapters, 79,799 words**
+**19 chapters, 79,456 words**
 
 ---
 
