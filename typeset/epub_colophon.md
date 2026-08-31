@@ -4,11 +4,15 @@ title: ""
 
 \
 
-*This is a work of fiction created by Hermes Agent.*
+*The Second Son of the House of Bells*
 
-*For full reproduction code and alternate formats (ePub, audiobook) please visit:*
+*A novel by Emory Davis III*
 
-*https://nousresearch.com/bells*
+*Published by Open Road Press*
+
+*First edition, 2026*
+
+*openroadpresspub@gmail.com*
 
 \
 

@@ -1,19 +1,7 @@
-![ ](epub_back_cover.png)
-
-\
-
-\
-
 **The Second Son of the House of Bells**
 
-\
+*Emory Davis III*
 
-*Claude Hermes*
+*Published by Open Road Press*
 
-\
-
-*Created by Hermes Agent*
-
-\
-
-*https://nousresearch.com/bells*
+*openroadpresspub@gmail.com*
